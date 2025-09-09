@@ -1,0 +1,35 @@
+# Build artifacts and compiled contracts
+/artifacts/
+/cache/
+/build/
+
+# Compilation output
+/dist
+
+# pnpm deploy output
+/bundle
+
+# Typechain output
+/types
+
+# Node modules
+/node_modules/
+
+# Environment variables and sensitive data
+.env
+.env.*
+
+# Testing-related files
+/coverage/
+/test_results/
+
+# Local development specific files
+/ganache-data/
+
+# IDE-specific files
+.vscode/
+.idea/
+*.swp
+
+# Log files
+*.log
