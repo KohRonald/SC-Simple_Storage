@@ -1,9 +1,9 @@
 import { buildModule } from "@nomicfoundation/hardhat-ignition/modules";
 
-export default buildModule("CounterModule", (m) => {
-  const counter = m.contract("Counter");
+export default buildModule("SimpleStorageModule", (m) => {
+  const simpleStorage = m.contract("SimpleStorage");
 
-  m.call(counter, "incBy", [5n]);
+  m.call(simpleStorage, "updateValue", [0, 42n]);
 
-  return { counter };
+  return { simpleStorage };
 });

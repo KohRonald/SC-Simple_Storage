@@ -1,6 +1,6 @@
 ## Project Overview
 
-This Smart Contract project includes:
+This Smart Contract project written with hardhat version 3 includes:
 
 - A Simple Storage to enable users to:
     - Store uint256 values under their address
@@ -9,7 +9,6 @@ This Smart Contract project includes:
 
 - Foundry-compatible Solidity unit tests.
 - TypeScript integration tests using `mocha` and ethers.js
-
 
 ## Project setup
 
